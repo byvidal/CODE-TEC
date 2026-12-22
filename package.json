@@ -1,5 +1,5 @@
 {
-  "name": "edafonex-telemetry",
+  "name": "colibri-iot",
   "version": "1.0.0",
   "description": "Sistema de Adquisición de Datos y Teleproceso (Hackathon).",
   "main": "src/server.js",
@@ -19,11 +19,14 @@
     "hackathon"
   ],
   "author": "",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^16.6.1",
     "express": "^4.22.3",
     "sqlite3": "^6.0.1"
+  },
+  "overrides": {
+    "tar": "8.1.12"
   }
 }

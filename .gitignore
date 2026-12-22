@@ -1,6 +1,38 @@
+# Dependencias
 node_modules/
+
+# Variables de entorno y secretos
 .env
+.env.*
+!.env.example
+
+# Logs
+*.log
 npm-debug.log*
-server*.log
+yarn-debug.log*
+pnpm-debug.log*
+
+# Archivos del sistema operativo
 .DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores e IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos temporales
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# Resultados de compilación y pruebas
+dist/
+build/
+coverage/
+
+# Estado local generado
 src/data/businessState.json
